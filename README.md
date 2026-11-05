@@ -18,9 +18,6 @@ Je travaille sur des projets web et data : front‑end HTML/CSS, applications Ja
 - WatchDOGAPI — https://github.com/jacob926/WatchDOGAPI (API en JavaScript)
 - Recherche‑Opérationnelle — https://github.com/jacob926/Recherche-Op-rationelle- (algorithmes MiniLi, Hammer, Stepping Stone)
 
-## Souhaitez‑vous voir autre chose ?
-Si vous voulez que j'ajoute une capture d'écran, un GIF d'en‑tête, des badges de statistiques GitHub, ou une section bilingue FR/EN, dites‑le et je l'ajoute.
 
----
 
 Merci de visiter mon profil ! 🚀
