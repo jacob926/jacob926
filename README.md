@@ -11,7 +11,7 @@
 <!-- ======================================================= -->
 
 <h2 align="center">
-  Full Stack Developer | Python | Systems & Network Administration
+ DevSecOps | Full Stack Developer | Python | Systems & Network Administration
 </h2>
 
 <p align="center">
