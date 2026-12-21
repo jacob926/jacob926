@@ -172,7 +172,7 @@ A Machine Learning project focused on data preprocessing, feature engineering, m
 ## GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA&include_all_commits=true" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jacob926&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA&include_all_commits=true" alt="GitHub statistics"/>
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jacob926&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages"/>
 </p>
 
@@ -191,7 +191,7 @@ A Machine Learning project focused on data preprocessing, feature engineering, m
 I am open to technical collaborations, software development projects and opportunities related to DevSecOps, Python development and infrastructure engineering.
 
 - **Portfolio:** https://portfolio-jacob-bless.vercel.app/
-- **LinkedIn:** https://www.linkedin.com/
+- **LinkedIn:** https://www.linkedin.com/in/jacob-bless-randrianambinina
 - **Email:** jacobblessrandrianambinina@gmail.com
 
 <p align="center">
