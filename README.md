@@ -11,7 +11,7 @@
 <!-- ======================================================= -->
 
 <h2 align="center">
- DevSecOps | Full Stack Developer | Python | Systems & Network Administration
+ Junior DevSecOps Engineer & Python Developer | Linux, Docker, CI/CD, Networking
 </h2>
 
 <p align="center">
@@ -173,11 +173,11 @@ A Machine Learning project focused on data preprocessing, feature engineering, m
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA&include_all_commits=true" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jacob926&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=TON_USERNAME&theme=transparent&hide_border=true&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=jacob926&theme=transparent&hide_border=true&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 </p>
 
 <br/>
